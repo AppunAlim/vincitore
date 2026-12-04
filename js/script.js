@@ -469,3 +469,11 @@ document.getElementById("api-retry")
   .addEventListener("click", ambilTestimoni);
 
 ambilTestimoni();
+
+// Export fungsi untuk keperluan testing Jest
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = {
+    formatRupiah,
+    filterByLevel,
+  };
+}
